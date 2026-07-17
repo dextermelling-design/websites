@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Websites — Test Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="card">
+    <p class="eyebrow">Local → GitHub test</p>
+    <h1>It works.</h1>
+    <p class="lede">
+      This page lives in your <code>websites</code> folder on this PC.
+      After you push, the same files show up on GitHub.
+    </p>
+    <ul class="checklist">
+      <li>Edit files locally</li>
+      <li><code>git add</code> + <code>git commit</code></li>
+      <li><code>git push</code> to mirror on GitHub</li>
+    </ul>
+    <div class="actions">
+      <button type="button" id="ping">Click me</button>
+      <span id="status" aria-live="polite">Ready</span>
+    </div>
+    <footer>
+      <span>dextermelling-design / websites</span>
+      <span id="clock"></span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
